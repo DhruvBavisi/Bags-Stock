@@ -24,8 +24,8 @@ function MissingEnvScreen() {
             Create a <code>.env</code> file in the project root and add the required values:
           </p>
           <pre style={{ overflowX: 'auto' }}>
-{`VITE_SUPABASE_URL=https://your-project.supabase.co
-VITE_SUPABASE_ANON_KEY=your-anon-key`}
+{`SUPABASE_URL=https://your-project.supabase.co
+SUPABASE_ANON_KEY=your-anon-key`}
           </pre>
           <p style={{ marginBottom: 0 }}>
             After saving the file, restart the dev server.
